@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+
+    <!-- Мороженое -->
+    <symbol id="icon-icecream" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="2"
+    stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 13 L12 23 L17 13"/>
+        <path d="M7 13 C4 11 5 6 9 6 C10 1 17 2 18 7 C22 8 21 13 17 14 Z"/>
+    </symbol>
+
+    <!-- Сердечко -->
+    <symbol id="icon-heart" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="2"
+    stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20.8 8.5 C20.8 14 12 21 12 21 S3.2 14 3.2 8.5 C3.2 3 10 2 12 7 C14 2 20.8 3 20.8 8.5 Z"/>
+    </symbol>
+
+    <!-- Звёздочки -->
+    <symbol id="icon-sparkles" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="2"
+    stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2 L14 9 L21 12 L14 14 L12 22 L10 14 L3 12 L10 9 Z"/>
+        <path d="M19 2 L20 5 L23 6 L20 7 L19 10 L18 7 L15 6 L18 5 Z"/>
+    </symbol>
+
+    <!-- Телефон -->
+    <symbol id="icon-phone" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="2"
+    stroke-linecap="round" stroke-linejoin="round">
+        <rect x="7" y="2" width="10" height="20" rx="2"/>
+        <path d="M11 18h2"/>
+    </symbol>
+
+    <!-- Адрес -->
+    <symbol id="icon-pin" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="2"
+    stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/>
+        <circle cx="12" cy="10" r="2.5"/>
+    </symbol>
+    <symbol id="icon-berry" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 42C17 34 8 27 10 18C12 9 22 10 24 17C27 9 38 10 39 18C41 27 31 35 24 42Z"/>
+    <path d="M24 14 21 8M24 14 29 7M24 14 16 11"/>
+    <path d="M17 20h.1M27 24h.1M20 29h.1M31 18h.1"/>
+</symbol>
+
+<symbol id="icon-chocolate" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m10 15 23-7 7 25-23 7Z"/>
+    <path d="m10 15 8 5 7-2 8-10M18 20l7 23M25 18l8 22"/>
+    <path d="m18 20 7-2 8 4"/>
+</symbol>
+
+<symbol id="icon-bottle" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19 7h10v5l4 5v22H15V17l4-5Z"/>
+    <path d="M19 12h10M15 19h18M20 25h8"/>
+    <path d="M21 4h6"/>
+</symbol>
+</svg>
+

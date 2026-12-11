@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Цены — Creamy</title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.min2.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    
+<header class="header">
+    <div class="container header__inner">
+        <a href="index.html" class="logo">
+            <img src="img/logo.svg" width="160" height="40" alt="Мороженое Creamy — на
+            главную">
+            </a>
+        <nav class="nav">
+            <ul class="nav__list" id="nav">
+                <li><a href="index.html" class="nav__link">Главная</a></li>
+                <li><a href="services.html" class="nav__link">Меню</a></li>
+                <li><a href="prices.html" class="nav__link">Цены</a></li>
+                <li><a href="promo.html" class="nav__link">Акции</a></li>
+                <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+<section class="page">
+    <div class="container">
+
+        <h1 class="page__title">Цены</h1>
+
+        <!-- Таблица-прайс -->
+        <table class="price-table">
+            <caption>Мороженое и напитки</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Название</th>
+                    <th scope="col">Порция</th>
+                    <th scope="col">Цена</th>
+                    <th scope="col">Категория</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td data-label="Название">Ванильное мороженое</td>
+                    <td data-label="Порция">100 г</td>
+                    <td data-label="Цена">700 ₸</td>
+                    <td data-label="Категория">Классическое</td>
+                </tr>
+                <tr>
+                    <td data-label="Название">Клубничное мороженое</td>
+                    <td data-label="Порция">100 г</td>
+                    <td data-label="Цена">750 ₸</td>
+                    <td data-label="Категория">Классическое</td>
+                </tr>
+                <tr>
+                    <td data-label="Название">Фисташковое мороженое</td>
+                    <td data-label="Порция">100 г</td>
+                    <td data-label="Цена">850 ₸</td>
+                    <td data-label="Категория">Классическое</td>
+                </tr>
+                <tr>
+                    <td data-label="Название">Манговое мороженое</td>
+                    <td data-label="Порция">100 г</td>
+                    <td data-label="Цена">800 ₸</td>
+                    <td data-label="Категория">Фруктовое</td>
+                </tr>
+                <tr>
+                    <td data-label="Название">Лимонный сорбет</td>
+                    <td data-label="Порция">100 г</td>
+                    <td data-label="Цена">700 ₸</td>
+                    <td data-label="Категория">Фруктовое</td>
+                </tr>
+                <tr>
+                    <td data-label="Название">Шоколадное мороженое</td>
+                    <td data-label="Порция">100 г</td>
+                    <td data-label="Цена">800 ₸</td>
+                    <td data-label="Категория">Шоколадное</td>
+                </tr>
+                <tr>
+                    <td data-label="Название">Ванильный коктейль</td>
+                    <td data-label="Порция">300 мл</td>
+                    <td data-label="Цена">900 ₸</td>
+                    <td data-label="Категория">Напитки</td>
+                </tr>
+                <tr>
+                    <td data-label="Название">Клубничный коктейль</td>
+                    <td data-label="Порция">300 мл</td>
+                    <td data-label="Цена">950 ₸</td>
+                    <td data-label="Категория">Напитки</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Таблица сравнения с прокруткой -->
+        <h2 class="menu-section">Сравнение наборов</h2>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Сравнение наборов">
+            <table class="compare-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Набор</th>
+                        <th scope="col">Порций</th>
+                        <th scope="col">Цена</th>
+                        <th scope="col">Экономия</th>
+                        <th scope="col">Дополнение</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Мини</th>
+                        <td>2</td>
+                        <td>1 300 ₸</td>
+                        <td>5%</td>
+                        <td>Посыпка</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Стандарт</th>
+                        <td>4</td>
+                        <td>2 500 ₸</td>
+                        <td>10%</td>
+                        <td>Два топпинга</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Семейный</th>
+                        <td>6</td>
+                        <td>3 600 ₸</td>
+                        <td>15%</td>
+                        <td>Три топпинга</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Гибкие блоки -->
+        <h2 class="menu-section">Наборы</h2>
+
+        <div class="plans">
+            <div class="plan">
+                <h3 class="plan__title">Маленький</h3>
+                <p class="plan__price">1 300 ₸</p>
+                <p>Два шарика мороженого на выбор</p>
+            </div>
+
+            <div class="plan plan--popular">
+                <h3 class="plan__title">Сладкий перерыв</h3>
+                <p class="plan__price">2 500 ₸</p>
+                <p>Четыре шарика мороженого и два топпинга</p>
+            </div>
+
+            <div class="plan">
+                <h3 class="plan__title">Для компании</h3>
+                <p class="plan__price">3 600 ₸</p>
+                <p>Шесть шариков мороженого и три топпинга</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<a href="tel:+77000000000" class="mobile-cta">Позвонить и заказать</a>
+</main>
+
+<footer class="footer">
+    <div class="container footer__grid">
+
+        <a href="index.html" class="footer__logo">
+            <img src="img/logo.svg" width="160" height="40" alt="Creamy — мороженое">
+        </a>
+
+        <div class="footer__contacts">
+
+            <a class="footer__link" href="tel:+77000000000">
+                <svg class="icon" aria-hidden="true" focusable="false">
+                    <use href="img/sprite.svg#icon-phone"></use>
+                </svg>
+                +7 (700) 000-00-00
+            </a>
+
+            <p class="footer__link">
+                <svg class="icon" aria-hidden="true" focusable="false">
+                    <use href="img/sprite.svg#icon-pin"></use>
+                </svg>
+                ул. Сладенькая, 10
+            </p>
+
+        </div>
+
+        <nav class="footer__nav" aria-label="Меню в подвале">
+            <a href="services.html">Меню</a>
+            <a href="prices.html">Цены</a>
+            <a href="promo.html">Акции</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+
+        <p class="footer__copy">
+            © 2026 Creamy — мороженое для хорошего настроения
+        </p>
+
+    </div>
+</footer>
+
+</body>
+</html>

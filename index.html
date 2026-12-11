@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<!-- Главная строка адаптивного сайта -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creamy — вкусное мороженое на каждый день</title>
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.min2.css">
+<script src="js/main.js" defer></script>
+</head>
+
+<body>
+<header class="header">
+    <div class="container header__inner">
+        <a href="index.html" class="logo">
+            <img src="img/logo.svg" width="160" height="40" alt="Мороженое Creamy — на
+            главную">
+            </a>
+            
+    <button class="burger" type="button"
+        aria-label="открыть меню"
+        aria-expanded="false"
+        aria-controls="nav">
+    <span class="burger__line"></span>
+    <span class="burger__line"></span>
+    <span class="burger__line"></span>
+</button>
+        <nav class="nav" id="nav">
+            <ul class="nav__list">
+                <li><a href="index.html" class="nav__link">Главная</a></li>
+                <li><a href="services.html" class="nav__link">Меню</a></li>
+                <li><a href="prices.html" class="nav__link">Цены</a></li>
+                <li><a href="promo.html" class="nav__link">Акции</a></li>
+                <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container hero__inner">
+            <div class="hero__text">
+                <h1 class="hero__title">Мороженое Creamy</h1>
+                <p class="hero__subtitle">Нежное мороженое, любимые вкусы и сладкое настроение каждый день!</p>
+                <a href="contacts.html" class="btn">Выбрать мороженое</a>
+                <button class="btn btn--outline" type="button" data-open-dialog="hours">Часы работы</button>
+            </div>
+           <picture class="hero__media">
+            <!-- ПК и планшет: широкое фото -->
+             <source media="(min-width: 768px)"
+             srcset="img/creamy(1).webp 800w, img/creamy.webp 1200w"
+             sizes="(min-width: 1024px) 50vw, 100vw">
+             <!-- Телефон: квадратное фото -->
+              <img src="img/creamy (3).webp"
+              width="600" height="600"
+              fetchpriority="high"
+              alt="Я кричу, ты кричишь, мы все кричим за мороженое!">
+</picture>
+        </div>
+    </section>
+
+    <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" ariahidden="true">
+        <path d="M0 0 H1440 V40 C1080 80 360 0 0 40 Z"/>
+        </svg>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас</h2>
+    
+            <div class="features__list">
+    
+                <article class="card feature">
+                    <svg class="icon icon--big" aria-hidden="true" focusable="false">
+                        <use href="img/sprite.svg#icon-icecream"></use>
+                    </svg>
+                    <h3 class="card__title">Большой выбор вкусов</h3>
+                    <p class="card__text">От классической ванили до необычных и оригинальных сочетаний.</p>
+                </article>
+    
+                <article class="card feature">
+                    <svg class="icon icon--big" aria-hidden="true" focusable="false">
+                        <use href="img/sprite.svg#icon-heart"></use>
+                    </svg>
+                    <h3 class="card__title">Качественные ингредиенты</h3>
+                    <p class="card__text">Используем качественные продукты для приготовления нашего мороженого.</p>
+                </article>
+    
+                <article class="card feature">
+                    <svg class="icon icon--big" aria-hidden="true" focusable="false">
+                        <use href="img/sprite.svg#icon-sparkles"></use>
+                    </svg>
+                    <h3 class="card__title">Любимые десерты</h3>
+                    <p class="card__text">Предлагаем мороженое, молочные коктейли и другие сладкие угощения.</p>
+                </article>
+    
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container about__inner">
+            <div class="about__text">
+                <h2 class="section-title">О нас</h2>
+                <p>Creamy — это место для настоящих любителей мороженого. Мы предлагаем разнообразные вкусы и десерты из качественных ингредиентов.</p>
+                <p>От классической ванили до необычных сочетаний — у нас каждый найдёт десерт по душе. Мы стремимся сделать каждый день немного слаще!</p>
+            </div>
+            <img class="about__img" src="img/interior.jpg"
+            loading="lazy" 
+            alt="Ассортимент мороженого Creamy">
+        </div>
+    </section>
+    <section class="gallery-block">
+        <div class="container">
+            <h2 class="section-title">Наша атмосфера</h2>
+    
+            <div class="gallery">
+                <img class="gallery_item gallery_item--big"
+                     src="img/gallery-1.webp"
+                     width="600" height="600"
+                     loading="lazy"
+                     alt="Уютный зал Creamy">
+    
+                <img class="gallery__item"
+                     src="img/gallery-2.webp"
+                     width="600" height="600"
+                     loading="lazy"
+                     alt="Витрина с мороженым">
+    
+                <img class="gallery__item"
+                     src="img/gallery-3.webp"
+                     width="600" height="600"
+                     loading="lazy"
+                     alt="Столик в кафе">
+    
+                <img class="gallery__item"
+                     src="img/gallery-4.webp"
+                     width="600" height="600"
+                     loading="lazy"
+                     alt="Разноцветное мороженое">
+    
+                <img class="gallery__item"
+                     src="img/gallery-5.webp"
+                     width="600" height="600"
+                     loading="lazy"
+                     alt="Десерт с ягодами">
+            </div>
+        </div>
+    </section>
+    <section class="video-block">
+<div class="container">
+
+<figure class="audio">
+    <figcaption>Музыкальное настроение Creamy</figcaption>
+    <audio controls preload="none" src="media/creamy.mp3"></audio>
+</figure>
+
+<h2 class="section-title">Нежность в каждом кусочке</h2>
+
+<video class="video"
+       controls
+       preload="metadata"
+       playsinline
+       poster="img/video-poster.webp"
+       width="1280"
+       height="720">
+
+    <source src="media/6430762-Hd 1920 1080 25Fps.mp4" type="video/mp4">
+
+    <track kind="captions"
+           src="media/creamy.vtt"
+           srclang="ru"
+           label="Русский"
+           default>
+
+    Ваш браузер не поддерживает видео.
+    <a href="media/6430762-Hd 1920 1080 25Fps.mp4">Скачать видео</a>.
+</video>
+</div>
+
+</section>
+    <div class="reviews__track" tabindex="0" aria-label="Отзывы">
+    <blockquote class="review">
+        <p>Очень вкусное мороженое! Особенно понравилась клубника — обязательно вернусь ещё.</p>
+        <footer>— Алина, гостья</footer>
+    </blockquote>
+
+    <blockquote class="review">
+        <p>Уютное место и большой выбор вкусов. Ванильный коктейль просто замечательный!</p>
+        <footer>— Данияр, гость</footer>
+    </blockquote>
+
+    <blockquote class="review">
+        <p>Попробовала фисташковое мороженое и осталась в восторге. Нежное и совсем не приторное.</p>
+        <footer>— Милана, гостья</footer>
+    </blockquote>
+
+    <blockquote class="review">
+        <p>Очень понравился шоколадный вкус. Порции хорошие, а оформление десертов красивое.</p>
+        <footer>— Арман, гость</footer>
+    </blockquote>
+
+    <blockquote class="review">
+        <p>Заглянули сюда с подругой и отлично провели время. Теперь Creamy — наше любимое место для сладкого перерыва!</p>
+        <footer>— София, гостья</footer>
+    </blockquote>
+</div>
+    <section class="faq">
+    <div class="container">
+        <h2 class="section-title">Частые вопросы</h2>
+
+        <details class="faq__item" name="faq">
+            <summary class="faq__question">Есть ли мороженое без сахара?</summary>
+            <div class="faq__answer">
+                <p>Да, у нас есть несколько вариантов мороженого без добавленного сахара.</p>
+            </div>
+        </details>
+
+        <details class="faq__item" name="faq">
+            <summary class="faq__question">Можно ли заказать мороженое с собой?</summary>
+            <div class="faq__answer">
+                <p>Конечно! Мы аккуратно упакуем ваш заказ, чтобы его было удобно взять с собой.</p>
+            </div>
+        </details>
+
+        <details class="faq__item" name="faq">
+            <summary class="faq__question">Есть ли фруктовое мороженое?</summary>
+            <div class="faq__answer">
+                <p>Да, в нашем меню есть фруктовые вкусы с ягодами и натуральными фруктами.</p>
+            </div>
+        </details>
+
+        <details class="faq__item" name="faq">
+            <summary class="faq__question">Можно ли заказать несколько вкусов?</summary>
+            <div class="faq__answer">
+                <p>Да, вы можете выбрать несколько любимых вкусов и объединить их в одном заказе.</p>
+            </div>
+        </details>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer__grid">
+
+        <a href="index.html" class="footer__logo">
+            <img src="img/logo.svg" width="160" height="40" alt="Creamy — мороженое">
+        </a>
+
+        <div class="footer__contacts">
+
+            <a class="footer__link" href="tel:+77000000000">
+                <svg class="icon" aria-hidden="true" focusable="false">
+                    <use href="img/sprite.svg#icon-phone"></use>
+                </svg>
+                +7 (700) 000-00-00
+            </a>
+
+            <p class="footer__link">
+                <svg class="icon" aria-hidden="true" focusable="false">
+                    <use href="img/sprite.svg#icon-pin"></use>
+                </svg>
+                ул. Сладенькая, 10
+            </p>
+
+        </div>
+
+        <nav class="footer__nav" aria-label="Меню в подвале">
+            <a href="services.html">Меню</a>
+            <a href="prices.html">Цены</a>
+            <a href="promo.html">Акции</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+
+        <p class="footer__copy">
+            © 2026 Creamy — мороженое для хорошего настроения
+        </p>
+
+    </div>
+</footer>
+<dialog class="dialog" id="hours" aria-labelledby="hours-title">
+<div class="dialog__body">
+<h2 id="hours-title">Часы работы</h2>
+<p>Пн–Пт: 8:00–22:00<br>Сб–Вс: 9:00–23:00</p>
+<form method="dialog">
+<button class="btn">Понятно</button>
+</form>
+</div>
+</dialog>
+</body>
+
+</html>

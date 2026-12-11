@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<!-- Главная строка адаптивного сайта -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Меню — Creamy</title>
+<link rel="stylesheet" href="css/style.min2.css">
+<script src="js/main.js" defer></script>
+</head>
+
+<body>
+   
+<header class="header">
+    <div class="container header__inner">
+       <a href="index.html" class="logo">
+            <img src="img/logo.svg" width="160" height="40" alt="Мороженое Creamy — на
+            главную">
+            </a>
+        <nav class="nav">
+            <ul class="nav__list">
+                <li><a href="index.html" class="nav__link">Главная</a></li>
+                <li><a href="services.html" class="nav__link">Меню</a></li>
+                <li><a href="prices.html" class="nav__link">Цены</a></li>
+                <li><a href="promo.html" class="nav__link">Акции</a></li>
+                <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    
+<section class="page">
+    <div class="container">
+        <h1 class="page__title">Меню</h1>
+
+      <nav class="chips" aria-label="Разделы меню">
+    <a href="#classic" class="chip">
+        <svg class="icon" aria-hidden="true">
+            <use href="img/sprite.svg#icon-icecream"></use>
+        </svg>
+        Классическое
+    </a>
+
+    <a href="#fruit" class="chip">
+        <svg class="icon" aria-hidden="true">
+            <use href="img/sprite.svg#icon-berry"></use>
+        </svg>
+        Фруктовое
+    </a>
+
+    <a href="#chocolate" class="chip">
+        <svg class="icon" aria-hidden="true">
+            <use href="img/sprite.svg#icon-chocolate"></use>
+        </svg>
+        Шоколадное
+    </a>
+
+    <a href="#drinks" class="chip">
+        <svg class="icon" aria-hidden="true">
+            <use href="img/sprite.svg#icon-bottle"></use>
+        </svg>
+        Напитки
+    </a>
+</nav>
+
+        <h2 class="menu-section" id="classic">Классическое мороженое</h2>
+        <div class="menu-grid">
+            <article class="product">
+                <img class="product__img" src="img/menu-vanilla.webp" width="600" height="600" loading="lazy" alt="Ванильное мороженое">
+                <div class="product__body">
+                    <h3 class="product__title">Ванильное</h3>
+                    <p class="product__text">Нежное сливочное мороженое с натуральным ароматом ванили.</p>
+                    <div class="product__footer">
+                        <span class="product__price">700 ₸</span>
+                        <a href="contacts.html" class="btn btn--small">Заказать</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product">
+                <img class="product__img" src="img/menu-strawberry.webp" width="600" height="600" loading="lazy" alt="Клубничное мороженое">
+                <div class="product__body">
+                    <h3 class="product__title">Клубничное</h3>
+                    <p class="product__text">Сладкое мороженое с нежным вкусом спелой клубники.</p>
+                    <div class="product__footer">
+                        <span class="product__price">750 ₸</span>
+                        <a href="contacts.html" class="btn btn--small">Заказать</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product">
+                <img class="product__img" src="img/menu-pistachio.webp" width="600" height="593" loading="lazy" alt="Фисташковое мороженое">
+                <div class="product__body">
+                    <h3 class="product__title">Фисташковое</h3>
+                    <p class="product__text">Сливочное мороженое с насыщенным ореховым вкусом.</p>
+                    <div class="product__footer">
+                        <span class="product__price">850 ₸</span>
+                        <a href="contacts.html" class="btn btn--small">Заказать</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <h2 class="menu-section" id="fruit">Фруктовое мороженое</h2>
+        <div class="menu-grid">
+
+            <article class="product">
+                <img class="product__img" src="img/menu-mango.webp" width="600" height="600" loading="lazy" alt="Манговое мороженое">
+                <div class="product__body">
+                    <h3 class="product__title">Манговое</h3>
+                    <p class="product__text">Освежающий десерт с ярким вкусом спелого манго.</p>
+                    <div class="product__footer">
+                        <span class="product__price">800 ₸</span>
+                        <a href="contacts.html" class="btn btn--small">Заказать</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product">
+                <img class="product__img" src="img/menu-lemon.webp" width="600" height="726" loading="lazy" alt="Лимонный сорбет">
+                <div class="product__body">
+                    <h3 class="product__title">Лимонный сорбет</h3>
+                    <p class="product__text">Лёгкий фруктовый десерт с приятной цитрусовой кислинкой.</p>
+                    <div class="product__footer">
+                        <span class="product__price">700 ₸</span>
+                        <a href="contacts.html" class="btn btn--small">Заказать</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product">
+                <img class="product__img" src="img/menu-raspberry.webp" width="600" height="600" loading="lazy" alt="Малиновое мороженое">
+                <div class="product__body">
+                    <h3 class="product__title">Малиновое</h3>
+                    <p class="product__text">Нежный ягодный вкус с ароматом свежей малины.</p>
+                    <div class="product__footer">
+                        <span class="product__price">750 ₸</span>
+                        <a href="contacts.html" class="btn btn--small">Заказать</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <h2 class="menu-section" id="chocolate">Шоколадное мороженое</h2>
+        <div class="menu-grid">
+
+            <article class="product">
+                <img class="product__img" src="img/menu-chocolate.webp" width="600" height="600" loading="lazy" alt="Шоколадное мороженое">
+                <div class="product__body">
+                    <h3 class="product__title">Шоколадное</h3>
+                    <p class="product__text">Насыщенное сливочное мороженое с настоящим шоколадом.</p>
+                    <div class="product__footer">
+                        <span class="product__price">800 ₸</span>
+                        <a href="contacts.html" class="btn btn--small">Заказать</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product">
+                <img class="product__img" src="img/menu-caramel.webp" width="600" height="600" loading="lazy" alt="Карамельное мороженое">
+                <div class="product__body">
+                    <h3 class="product__title">Солёная карамель</h3>
+                    <p class="product__text">Сливочное мороженое с мягкой карамельной сладостью.</p>
+                    <div class="product__footer">
+                        <span class="product__price">850 ₸</span>
+                        <a href="contacts.html" class="btn btn--small">Заказать</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product">
+                <img class="product__img" src="img/menu-cookie.webp" width="600" height="556" loading="lazy" alt="Мороженое с печеньем">
+                <div class="product__body">
+                    <h3 class="product__title">Cookies</h3>
+                    <p class="product__text">Ванильное мороженое с кусочками шоколадного печенья.</p>
+                    <div class="product__footer">
+                        <span class="product__price">900 ₸</span>
+                        <a href="contacts.html" class="btn btn--small">Заказать</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <h2 class="menu-section" id="drinks">Молочные коктейли</h2>
+        <div class="menu-grid">
+            <article class="product">
+                <img class="product__img" src="img/menu-vanilla-shake.webp" width="600" height="900" loading="lazy" alt="Ванильный молочный коктейль">
+                <div class="product__body">
+                    <h3 class="product__title">Ванильный коктейль</h3>
+                    <p class="product__text">Молочный коктейль с нежным ванильным вкусом. 300 мл.</p>
+                    <div class="product__footer">
+                        <span class="product__price">900 ₸</span>
+                        <a href="contacts.html" class="btn btn--small">Заказать</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product">
+                <img class="product__img" src="img/menu-strawberry-shake.webp" width="600" height="600" loading="lazy" alt="Клубничный молочный коктейль">
+                <div class="product__body">
+                    <h3 class="product__title">Клубничный коктейль</h3>
+                    <p class="product__text">Молочный коктейль со вкусом спелой клубники. 300 мл.</p>
+                    <div class="product__footer">
+                        <span class="product__price">950 ₸</span>
+                        <a href="contacts.html" class="btn btn--small">Заказать</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product">
+                <img class="product__img" src="img/menu-chocolate-shake.webp" width="599" height="893" loading="lazy" alt="Шоколадный молочный коктейль">
+                <div class="product__body">
+                    <h3 class="product__title">Шоколадный коктейль</h3>
+                    <p class="product__text">Густой молочный коктейль с шоколадным вкусом. 300 мл.</p>
+                    <div class="product__footer">
+                        <span class="product__price">950 ₸</span>
+                        <a href="contacts.html" class="btn btn--small">Заказать</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- Кнопка вызова внизу экрана (только телефон и планшет) -->
+<a href="tel:+77000000000" class="mobile-cta">Позвонить и заказать</a>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer__grid">
+
+        <a href="index.html" class="footer__logo">
+            <img src="img/logo.svg" width="160" height="40" alt="Creamy — мороженое">
+        </a>
+
+        <div class="footer__contacts">
+
+            <a class="footer__link" href="tel:+77000000000">
+                <svg class="icon" aria-hidden="true" focusable="false">
+                    <use href="img/sprite.svg#icon-phone"></use>
+                </svg>
+                +7 (700) 000-00-00
+            </a>
+
+            <p class="footer__link">
+                <svg class="icon" aria-hidden="true" focusable="false">
+                    <use href="img/sprite.svg#icon-pin"></use>
+                </svg>
+                ул. Сладенькая, 10
+            </p>
+
+        </div>
+
+        <nav class="footer__nav" aria-label="Меню в подвале">
+            <a href="services.html">Меню</a>
+            <a href="prices.html">Цены</a>
+            <a href="promo.html">Акции</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+
+        <p class="footer__copy">
+            © 2026 Creamy — мороженое для хорошего настроения
+        </p>
+
+    </div>
+</footer>
+</body>
+</html>

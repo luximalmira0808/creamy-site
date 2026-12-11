@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" width="200" height="50">
+    <!-- Рожок -->
+    <path d="M10 23 L22 47 L34 23 Z" fill="#FDEBAA" stroke="#6E3427" stroke-width="1.5" stroke-linejoin="round"/>
+    
+    <!-- Шарик мороженого -->
+    <path d="M8 24 C3 20 6 13 12 12 C12 4 22 2 27 9 C35 7 39 16 34 22 C32 25 27 26 22 25 C17 27 12 27 8 24Z" fill="#FFBAA5" stroke="#6E3427" stroke-width="1.5"/>
+    
+    <!-- Вафельные линии -->
+    <path d="M15 29 L25 42 M28 29 L19 42 M13 34 L30 34" stroke="#C4BE53" stroke-width="1.2" stroke-linecap="round"/>
+    
+    <!-- Название -->
+    <text x="45" y="35" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#6E3427">Creamy</text>
+</svg>
